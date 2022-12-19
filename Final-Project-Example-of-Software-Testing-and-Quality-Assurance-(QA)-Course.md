@@ -1,4 +1,3 @@
-# Final Project Example of Software Testing and Quality Assurance (QA) Course
 ## Software under testing (SUT):
 The decomposition of the list of functions is presented in a mind map: 
 ## The list of functions and components that are involved in the work:

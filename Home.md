@@ -1,6 +1,6 @@
 # Editing Final Project Example of Software Testing and Quality Assurance (QA) Course
 ## Software under testing (SUT):
-The decomposition of the list of functions is presented in a mind map: ![BSPB](https://user-images.githubusercontent.com/120678840/210177640-7f5eff9e-594a-4164-a450-20bf9b2aa7d5.png)
+The decomposition of the list of functions is presented in a mind map: [Mind Map](https://user-images.githubusercontent.com/120678840/210177640-7f5eff9e-594a-4164-a450-20bf9b2aa7d5.png)
 ## The list of functions and components that are involved in the work:
 
 * Customer panel

@@ -17,7 +17,7 @@ The decomposition of the list of functions is presented in a mind map: [Mind Map
 * GUI
 * Compatibility
 ## Test Case Examples: [Test-Case-Examples](https://github.com/IrinaCherepanova/masa2022/wiki/Test-Case-Examples)
-## Test Checklist Examples: 
+## Test Checklist Examples: [Checklist-Examples](https://github.com/IrinaCherepanova/masa2022/wiki/Checklist-Examples)
 ## Test cases for the automation:
 ## Defects Examples:
 

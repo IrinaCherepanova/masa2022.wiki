@@ -19,5 +19,5 @@ The decomposition of the list of functions is presented in a mind map: [Mind Map
 ## Test Case Examples: [Test-Case-Examples](https://github.com/IrinaCherepanova/masa2022/wiki/Test-Case-Examples)
 ## Test Checklist Examples: [Checklist-Examples](https://github.com/IrinaCherepanova/masa2022/wiki/Checklist-Examples)
 ## Test plan: [Test-Plan-Example](https://github.com/IrinaCherepanova/masa2022/wiki/Test-Plan-Example)
-## Defects Examples: [Defects-Examples](https://github.com/IrinaCherepanova/masa2022/wiki/Defects-Examples)
+## Defects Examples: [Bugs-in-Jira](https://github.com/IrinaCherepanova/masa2022/wiki/Bugs-in-Jira)
 
